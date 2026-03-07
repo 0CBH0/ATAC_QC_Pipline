@@ -1,4 +1,4 @@
-# ATAC_QC_Pipline
+# ATAC_QC_Pipeline
 The shell script for QC of ATAC
 
 ## Requirement
@@ -16,4 +16,4 @@ bowtie2 --very-sensitive -x <genome> -1 temp.filter.fastq -2 temp.filter.fastq |
 samtools index <xxx.bam>
 ATACFragQC -i <xxx.bam> -r <annotation.gtf> -o -m C
 ~~~
-Or edit the header of example.sh to run the pipline automatically.
+Or edit the header of example.sh to run the pipeline automatically.
